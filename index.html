@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inicio | Arquitectura de Software</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Arquitectura de Software</h1>
+  <p>Contextos tradicionales y modernos</p>
+</header>
+
+<div class="navbar" data-active="inicio">
+  <div class="navbar-inner">
+    <div class="nav-title">Menú del Proyecto</div>
+    <button class="menu-btn" type="button" id="menuToggle" aria-expanded="false">
+      <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      Secciones
+    </button>
+  </div>
+
+  <div class="dropdown" id="menuDropdown">
+    <div class="menu" id="menuLinks">
+      <a href="index.html" data-key="inicio">Inicio <span class="badge">🏠</span></a>
+      <a href="presentacion.html" data-key="presentacion">Presentación <span class="badge">👤</span></a>
+      <a href="documentacion.html" data-key="documentacion">Documentación <span class="badge">📄</span></a>
+      <a href="uml.html" data-key="uml">UML <span class="badge">🧩</span></a>
+      <a href="clases.html" data-key="clases">Clases <span class="badge">📦</span></a>
+      <a href="componentes.html" data-key="componentes">Componentes <span class="badge">🧱</span></a>
+      <a href="despliegue.html" data-key="despliegue">Despliegue <span class="badge">☁️</span></a>
+      <a href="apis.html" data-key="apis">APIs <span class="badge">🔌</span></a>
+      <a href="conclusion.html" data-key="conclusion">Conclusión <span class="badge">✅</span></a>
+      <a href="referencias.html" data-key="referencias">Referencias <span class="badge">📚</span></a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Presentación del proyecto</h2>
+    <p>
+      Este sitio web académico desarrolla el tema <b>“Arquitectura de Software en contextos tradicionales y modernos”</b>.
+      Se organiza por secciones para explicar conceptos clave (documentación, UML, componentes, despliegue y APIs),
+      comparando cómo se aplican en sistemas tradicionales (monolíticos / por capas) y modernos (microservicios / nube).
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Datos generales</h2>
+    <ul>
+      <li><b>Asignatura:</b> Arquitectura de Software</li>
+      <li><b>Profesor:</b> (Escribe aquí el nombre del profesor)</li>
+      <li><b>Institución:</b> (Escribe aquí la universidad / ITSE si aplica)</li>
+      <li><b>Año:</b> 2026</li>
+      <li><b>Tema:</b> Arquitectura de Software en contextos tradicionales y modernos</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Objetivo</h2>
+    <p>
+      Analizar y comparar la arquitectura de software en contextos tradicionales y modernos, identificando
+      diferencias en organización de componentes, modelos de diseño, escalabilidad, despliegue e integración.
+      El objetivo es comprender cómo las decisiones arquitectónicas influyen en la calidad del sistema
+      (mantenibilidad, rendimiento, disponibilidad y seguridad).
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Alcance</h2>
+    <ul>
+      <li>Comparación entre arquitecturas tradicionales (monolitos, capas, despliegue centralizado) y modernas (microservicios, nube, CI/CD).</li>
+      <li>Uso de UML para representar estructura, dependencias e interacciones relevantes para arquitectura.</li>
+      <li>Interpretación de diagramas: clases, componentes y despliegue como soporte de documentación arquitectónica.</li>
+      <li>APIs como base de integración y desacoplamiento en soluciones modernas.</li>
+      <li>Conclusiones sobre cuándo conviene un enfoque u otro según el contexto.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Estructura del sitio</h2>
+    <p>Este sitio se divide en las siguientes secciones:</p>
+    <ul>
+      <li><b>Documentación:</b> importancia de documentar arquitectura y decisiones.</li>
+      <li><b>UML:</b> UML aplicado a arquitectura (estructura, interacción y despliegue).</li>
+      <li><b>Clases:</b> modelado de dominio aplicado a diferentes estilos arquitectónicos.</li>
+      <li><b>Componentes:</b> módulos/servicios, dependencias e interfaces.</li>
+      <li><b>Despliegue:</b> infraestructura y ejecución (tradicional vs moderna).</li>
+      <li><b>APIs:</b> contratos, integración y gobernanza en sistemas modernos.</li>
+      <li><b>Conclusión:</b> síntesis comparativa del tema.</li>
+      <li><b>Referencias:</b> fuentes consultadas.</li>
+    </ul>
+    <p class="muted">
+      La sección “Presentación” contiene únicamente la reseña de los estudiantes con sus fotos.
+    </p>
+  </div>
+
+</div>
+
+<footer>© 2026 - Arquitectura de Software</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Despliegue | Arquitectura de Software</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Diagrama de Despliegue</h1>
+  <p>UML aplicado a arquitectura tradicional y moderna</p>
+</header>
+
+<div class="navbar" data-active="despliegue">
+  <div class="navbar-inner">
+    <div class="nav-title">Menú del Proyecto</div>
+    <button class="menu-btn" type="button" id="menuToggle" aria-expanded="false">
+      <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      Secciones
+    </button>
+  </div>
+
+  <div class="dropdown" id="menuDropdown">
+    <div class="menu" id="menuLinks">
+      <a href="index.html" data-key="inicio">Inicio <span class="badge">🏠</span></a>
+      <a href="presentacion.html" data-key="presentacion">Presentación <span class="badge">👤</span></a>
+      <a href="documentacion.html" data-key="documentacion">Documentación <span class="badge">📄</span></a>
+      <a href="uml.html" data-key="uml">UML <span class="badge">🧩</span></a>
+      <a href="clases.html" data-key="clases">Clases <span class="badge">📦</span></a>
+      <a href="componentes.html" data-key="componentes">Componentes <span class="badge">🧱</span></a>
+      <a href="despliegue.html" data-key="despliegue">Despliegue <span class="badge">☁️</span></a>
+      <a href="apis.html" data-key="apis">APIs <span class="badge">🔌</span></a>
+      <a href="conclusion.html" data-key="conclusion">Conclusión <span class="badge">✅</span></a>
+      <a href="referencias.html" data-key="referencias">Referencias <span class="badge">📚</span></a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h2>¿Qué es un diagrama de despliegue (UML)?</h2>
+    <p>
+      El diagrama de despliegue (UML) modela <b>dónde</b> y <b>cómo</b> se ejecuta el software:
+      nodos (servidores, máquinas virtuales, contenedores, dispositivos), redes y artefactos desplegados
+      (aplicaciones, servicios, bases de datos). En arquitectura, es clave para visualizar la
+      <b>infraestructura real</b> y su relación con atributos de calidad como <b>disponibilidad</b>,
+      <b>rendimiento</b>, <b>seguridad</b> y <b>escalabilidad</b>.
+    </p>
+    <p class="muted">
+      Este diagrama conecta decisiones de diseño con operación: balanceo, redundancia, zonas, red y seguridad.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Despliegue en arquitectura tradicional vs moderna</h2>
+
+    <h3>Arquitectura tradicional</h3>
+    <p>
+      En contextos tradicionales (monolito / capas), el despliegue suele ser más centralizado:
+      una aplicación principal se instala en uno o pocos servidores y se conecta a una base de datos
+      compartida. La escalabilidad se realiza principalmente de forma <b>vertical</b> (más recursos al servidor).
+    </p>
+    <ul>
+      <li>Servidor de aplicación (monolito) + servidor de base de datos.</li>
+      <li>Menos componentes distribuidos.</li>
+      <li>Escalado vertical y despliegues más “pesados”.</li>
+    </ul>
+
+    <h3>Arquitectura moderna</h3>
+    <p>
+      En contextos modernos (microservicios, nube, contenedores), el despliegue es distribuido:
+      servicios independientes se ejecutan en contenedores y se orquestan en clusters. La escalabilidad suele ser
+      <b>horizontal</b> (más instancias). Además se incorporan componentes de observabilidad, gateways,
+      y controles de seguridad como políticas y redes.
+    </p>
+    <ul>
+      <li>Contenedores / orquestación (por ejemplo, cluster).</li>
+      <li>Servicios independientes con despliegue y escalado por separado.</li>
+      <li>Alta disponibilidad mediante redundancia y balanceo.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Ejemplo simulado: Diagrama de despliegue (arquitectura moderna)</h2>
+    <p>
+      El siguiente diagrama simulado representa un despliegue moderno típico: un cliente accede por internet,
+      pasa por un balanceador, luego por un API Gateway dentro de un cluster que ejecuta microservicios.
+      Cada servicio se comunica con su base de datos y todos reportan a observabilidad.
+    </p>
+
+    <!-- ✅ DIAGRAMA DE DESPLIEGUE SIMULADO (SVG) -->
+    <svg class="img" viewBox="0 0 1200 720" xmlns="http://www.w3.org/2000/svg" role="img"
+         aria-label="Diagrama de despliegue simulado: cliente, balanceador, cluster, gateway, microservicios, BD y observabilidad">
+      <defs>
+        <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+          <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity="0.16"/>
+        </filter>
+        <linearGradient id="head" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#1e3c72"/>
+          <stop offset="1" stop-color="#2a5298"/>
+        </linearGradient>
+      </defs>
+
+      <!-- Panel -->
+      <rect x="40" y="40" width="1120" height="640" rx="22" fill="#ffffff" filter="url(#shadow)"/>
+      <rect x="40" y="40" width="1120" height="78" rx="22" fill="url(#head)"/>
+      <text x="80" y="92" font-family="Segoe UI, Arial" font-size="26" fill="#ffffff" font-weight="900">
+        UML — Diagrama de Despliegue (Ejemplo) — Arquitectura moderna
+      </text>
+
+      <!-- Internet / Client -->
+      <rect x="90" y="150" width="260" height="120" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+      <text x="120" y="195" font-family="Segoe UI, Arial" font-size="18" fill="#0f172a" font-weight="900">Nodo: Cliente</text>
+      <text x="120" y="225" font-family="Segoe UI, Arial" font-size="14" fill="#475569">Web / móvil</text>
+      <text x="120" y="250" font-family="Segoe UI, Arial" font-size="14" fill="#475569">HTTPS</text>
+
+      <!-- Load Balancer -->
+      <rect x="410" y="140" width="300" height="140" rx="16" fill="#e0f2fe" stroke="#38bdf8"/>
+      <text x="440" y="190" font-family="Segoe UI, Arial" font-size="18" fill="#0f172a" font-weight="900">Nodo: Balanceador</text>
+      <text x="440" y="220" font-family="Segoe UI, Arial" font-size="14" fill="#0f172a">Distribuye tráfico</text>
+      <text x="440" y="245" font-family="Segoe UI, Arial" font-size="14" fill="#0f172a">TLS / reglas</text>
+
+      <!-- Arrow client -> LB -->
+      <line x1="350" y1="210" x2="410" y2="210" stroke="#1e3c72" stroke-width="8" stroke-linecap="round"/>
+      <polygon points="410,210 398,202 398,218" fill="#1e3c72"/>
+      <text x="360" y="195" font-family="Segoe UI, Arial" font-size="12" fill="#475569">Internet</text>
+
+      <!-- Cluster box -->
+      <rect x="90" y="320" width="1000" height="330" rx="22" fill="#f8fafc" stroke="#e2e8f0"/>
+      <text x="130" y="360" font-family="Segoe UI, Arial" font-size="18" fill="#0f172a" font-weight="900">
+        Nodo: Cluster (Contenedores / Nube)
+      </text>
+
+      <!-- Gateway inside cluster -->
+      <rect x="130" y="390" width="260" height="110" rx="16" fill="#e0f2fe" stroke="#38bdf8"/>
+      <text x="155" y="435" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a" font-weight="900">Artefacto: API Gateway</text>
+      <text x="155" y="460" font-family="Segoe UI, Arial" font-size="13" fill="#0f172a">Auth • rutas • políticas</text>
+
+      <!-- Services inside cluster -->
+      <rect x="430" y="385" width="280" height="120" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="455" y="430" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a" font-weight="900">Servicio A</text>
+      <text x="455" y="455" font-family="Segoe UI, Arial" font-size="13" fill="#475569">Pod / Container</text>
+
+      <rect x="430" y="525" width="280" height="110" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="455" y="568" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a" font-weight="900">Servicio B</text>
+      <text x="455" y="592" font-family="Segoe UI, Arial" font-size="13" fill="#475569">Pod / Container</text>
+
+      <!-- Databases -->
+      <rect x="760" y="385" width="290" height="120" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="785" y="430" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a" font-weight="900">Nodo: DB A</text>
+      <text x="785" y="455" font-family="Segoe UI, Arial" font-size="13" fill="#475569">Persistencia del Servicio A</text>
+
+      <rect x="760" y="525" width="290" height="110" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="785" y="568" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a" font-weight="900">Nodo: DB B</text>
+      <text x="785" y="592" font-family="Segoe UI, Arial" font-size="13" fill="#475569">Persistencia del Servicio B</text>
+
+      <!-- Observability -->
+      <rect x="130" y="525" width="260" height="110" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="155" y="568" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a" font-weight="900">Observabilidad</text>
+      <text x="155" y="592" font-family="Segoe UI, Arial" font-size="13" fill="#475569">Logs • métricas • trazas</text>
+
+      <!-- LB -> Cluster Arrow -->
+      <line x1="560" y1="280" x2="560" y2="320" stroke="#1e3c72" stroke-width="8" stroke-linecap="round"/>
+      <polygon points="560,320 552,305 568,305" fill="#1e3c72"/>
+      <text x="575" y="305" font-family="Segoe UI, Arial" font-size="12" fill="#475569">Red interna</text>
+
+      <!-- Gateway -> Services -->
+      <line x1="390" y1="445" x2="430" y2="445" stroke="#1e3c72" stroke-width="7" stroke-linecap="round"/>
+      <polygon points="430,445 418,437 418,453" fill="#1e3c72"/>
+      <line x1="390" y1="460" x2="430" y2="580" stroke="#1e3c72" stroke-width="5" stroke-linecap="round"/>
+      <polygon points="430,580 418,574 428,565" fill="#1e3c72"/>
+
+      <!-- Services -> DBs (dashed) -->
+      <line x1="710" y1="445" x2="760" y2="445" stroke="#1e3c72" stroke-width="5" stroke-dasharray="10 8"/>
+      <line x1="710" y1="580" x2="760" y2="580" stroke="#1e3c72" stroke-width="5" stroke-dasharray="10 8"/>
+
+      <!-- Services -> Observability (dashed) -->
+      <line x1="570" y1="505" x2="260" y2="525" stroke="#38bdf8" stroke-width="4" stroke-dasharray="10 8"/>
+      <line x1="570" y1="525" x2="260" y2="525" stroke="#38bdf8" stroke-width="4" stroke-dasharray="10 8"/>
+      <line x1="570" y1="635" x2="260" y2="635" stroke="#38bdf8" stroke-width="4" stroke-dasharray="10 8"/>
+
+      <text x="90" y="700" font-family="Segoe UI, Arial" font-size="12" fill="#475569">
+        Nota: En arquitectura tradicional, muchos de estos elementos se consolidan en uno o pocos servidores (monolito + DB).
+      </text>
+    </svg>
+  </div>
+
+  <div class="card">
+    <h2>¿Qué representa este diagrama en arquitectura tradicional?</h2>
+    <p>
+      En un escenario tradicional, el diagrama suele simplificarse: un servidor de aplicación (monolito) y un
+      servidor de base de datos. La comunicación interna ocurre dentro del mismo proceso y la escalabilidad suele
+      depender de ampliar capacidad del servidor principal.
+    </p>
+
+    <table>
+      <tr><th>Aspecto</th><th>Tradicional</th><th>Moderno</th></tr>
+      <tr><td>Nodos</td><td>Pocos (centralizados)</td><td>Varios (distribuidos)</td></tr>
+      <tr><td>Escalado</td><td>Vertical</td><td>Horizontal</td></tr>
+      <tr><td>Despliegue</td><td>Unidad única</td><td>Servicios independientes</td></tr>
+      <tr><td>Disponibilidad</td><td>Limitada por punto único</td><td>Redundancia + balanceo</td></tr>
+    </table>
+  </div>
+
+</div>
+
+<footer>© 2026 - Arquitectura de Software</footer>
+<script src="app.js"></script>
+</body>
+</html>

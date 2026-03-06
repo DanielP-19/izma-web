@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Presentación | Arquitectura de Software</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Presentación</h1>
+  <p>Reseña de los estudiantes</p>
+</header>
+
+<div class="navbar" data-active="presentacion">
+  <div class="navbar-inner">
+    <div class="nav-title">Menú del Proyecto</div>
+    <button class="menu-btn" type="button" id="menuToggle" aria-expanded="false">
+      <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      Secciones
+    </button>
+  </div>
+
+  <div class="dropdown" id="menuDropdown">
+    <div class="menu" id="menuLinks">
+      <a href="index.html" data-key="inicio">Inicio <span class="badge">🏠</span></a>
+      <a href="presentacion.html" data-key="presentacion">Presentación <span class="badge">👤</span></a>
+      <a href="documentacion.html" data-key="documentacion">Documentación <span class="badge">📄</span></a>
+      <a href="uml.html" data-key="uml">UML <span class="badge">🧩</span></a>
+      <a href="clases.html" data-key="clases">Clases <span class="badge">📦</span></a>
+      <a href="componentes.html" data-key="componentes">Componentes <span class="badge">🧱</span></a>
+      <a href="despliegue.html" data-key="despliegue">Despliegue <span class="badge">☁️</span></a>
+      <a href="apis.html" data-key="apis">APIs <span class="badge">🔌</span></a>
+      <a href="conclusion.html" data-key="conclusion">Conclusión <span class="badge">✅</span></a>
+      <a href="referencias.html" data-key="referencias">Referencias <span class="badge">📚</span></a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Estudiantes</h2>
+    <p>
+      A continuación se presenta la reseña de los integrantes del proyecto, con una breve descripción
+      y fotografía.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Juan Castro</h2>
+
+    <!-- FOTO JUAN -->
+    <img class="img" src="imagenes/juan.jpg" alt="Foto de Juan Castro">
+
+    <p>
+      Estudiante universitario con interés en el diseño y desarrollo de sistemas. En este proyecto participa en el
+      análisis comparativo de arquitecturas tradicionales y modernas, la organización del contenido técnico y la
+      estructuración del sitio web para una presentación clara y profesional.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Joseph Pinzón</h2>
+
+    <!-- FOTO JOSEPH -->
+    <img class="img" src="imagenes/WhatsApp Image 2026-03-05 at 1.31.43 PM.png.jpeg" alt="Foto de Joseph Pinzón">
+
+    <p>
+      Estudiante universitario enfocado en comprender principios de arquitectura de software y su aplicación en
+      escenarios actuales. En este proyecto contribuye con investigación sobre prácticas modernas (APIs, despliegue
+      en nube, microservicios) y la elaboración de contenido técnico con enfoque académico.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Nota</h2>
+    <p class="muted">
+      Si no te cargan las fotos: revisa que exista la carpeta <b>imagenes</b> y que los nombres coincidan exactamente
+      (incluyendo mayúsculas/minúsculas).
+    </p>
+  </div>
+
+</div>
+
+<footer>© 2026 - Arquitectura de Software</footer>
+<script src="app.js"></script>
+</body>
+</html>

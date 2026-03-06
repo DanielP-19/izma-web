@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Conclusión | Arquitectura de Software</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Conclusión</h1>
+  <p>Síntesis: arquitectura de software en contextos tradicionales y modernos</p>
+</header>
+
+<div class="navbar" data-active="conclusion">
+  <div class="navbar-inner">
+    <div class="nav-title">Menú del Proyecto</div>
+    <button class="menu-btn" type="button" id="menuToggle" aria-expanded="false">
+      <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      Secciones
+    </button>
+  </div>
+
+  <div class="dropdown" id="menuDropdown">
+    <div class="menu" id="menuLinks">
+      <a href="index.html" data-key="inicio">Inicio <span class="badge">🏠</span></a>
+      <a href="presentacion.html" data-key="presentacion">Presentación <span class="badge">👤</span></a>
+      <a href="documentacion.html" data-key="documentacion">Documentación <span class="badge">📄</span></a>
+      <a href="uml.html" data-key="uml">UML <span class="badge">🧩</span></a>
+      <a href="clases.html" data-key="clases">Clases <span class="badge">📦</span></a>
+      <a href="componentes.html" data-key="componentes">Componentes <span class="badge">🧱</span></a>
+      <a href="despliegue.html" data-key="despliegue">Despliegue <span class="badge">☁️</span></a>
+      <a href="apis.html" data-key="apis">APIs <span class="badge">🔌</span></a>
+      <a href="conclusion.html" data-key="conclusion">Conclusión <span class="badge">✅</span></a>
+      <a href="referencias.html" data-key="referencias">Referencias <span class="badge">📚</span></a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Conclusión general</h2>
+    <p>
+      La arquitectura de software ha evolucionado desde enfoques tradicionales, caracterizados por sistemas
+      monolíticos y despliegues centralizados, hacia arquitecturas modernas basadas en servicios, nube y
+      despliegue continuo. Esta evolución no significa que lo tradicional sea “incorrecto”, sino que cada
+      enfoque responde a necesidades distintas de escala, complejidad, equipos y velocidad de cambio.
+    </p>
+    <p>
+      En contextos tradicionales, el valor principal está en la estabilidad del diseño, la simplicidad operativa
+      inicial y el control centralizado. En contextos modernos, el valor se centra en la independencia de
+      componentes, escalabilidad horizontal, resiliencia y capacidad de entrega frecuente sin afectar el sistema completo.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Lo aprendido a través de las secciones del sitio</h2>
+    <ul>
+      <li>
+        <b>Documentación:</b> es un activo estratégico. Permite comunicar decisiones arquitectónicas,
+        reducir riesgos y facilitar mantenimiento y evolución del sistema.
+      </li>
+      <li>
+        <b>UML:</b> no es solo “dibujar diagramas”, sino un medio formal para representar estructura,
+        dependencias, flujos y despliegue, mejorando la comprensión compartida del sistema.
+      </li>
+      <li>
+        <b>Clases:</b> ayudan a modelar el dominio. En arquitectura moderna, se recomienda modelar por servicio
+        (o contexto) para mantener bajo acoplamiento y límites claros.
+      </li>
+      <li>
+        <b>Componentes:</b> permiten visualizar módulos o servicios y sus interfaces. En microservicios, este diagrama
+        es clave para documentar contratos y dependencias entre servicios.
+      </li>
+      <li>
+        <b>Despliegue:</b> conecta software con infraestructura. En moderno, el despliegue distribuido agrega complejidad,
+        pero habilita alta disponibilidad, escalabilidad y operación controlada.
+      </li>
+      <li>
+        <b>APIs:</b> son la base de integración. En moderno, las APIs se vuelven fronteras de dominio, exigen gobernanza,
+        seguridad y versionado para evolucionar sin romper consumidores.
+      </li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Comparación final: tradicional vs moderno</h2>
+    <table>
+      <tr>
+        <th>Aspecto</th>
+        <th>Tradicional</th>
+        <th>Moderno</th>
+      </tr>
+      <tr>
+        <td>Estructura</td>
+        <td>Monolito / capas</td>
+        <td>Microservicios / servicios por dominio</td>
+      </tr>
+      <tr>
+        <td>Acoplamiento</td>
+        <td>Más alto</td>
+        <td>Más bajo (por contratos)</td>
+      </tr>
+      <tr>
+        <td>Escalabilidad</td>
+        <td>Vertical</td>
+        <td>Horizontal</td>
+      </tr>
+      <tr>
+        <td>Despliegue</td>
+        <td>Conjunto</td>
+        <td>Independiente</td>
+      </tr>
+      <tr>
+        <td>Integración</td>
+        <td>Interna</td>
+        <td>APIs / eventos</td>
+      </tr>
+      <tr>
+        <td>Operación</td>
+        <td>Más simple al inicio</td>
+        <td>Requiere observabilidad y automatización</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Resumen visual (simulado)</h2>
+
+    <!-- ✅ IMAGEN SIMULADA: resumen comparativo -->
+    <svg class="img" viewBox="0 0 1200 520" xmlns="http://www.w3.org/2000/svg" role="img"
+         aria-label="Resumen simulado: comparación arquitectura tradicional vs moderna">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#1e3c72"/>
+          <stop offset="1" stop-color="#2a5298"/>
+        </linearGradient>
+        <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+          <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity="0.16"/>
+        </filter>
+      </defs>
+
+      <rect x="40" y="40" width="1120" height="440" rx="22" fill="#fff" filter="url(#shadow)"/>
+      <rect x="40" y="40" width="1120" height="78" rx="22" fill="url(#g)"/>
+      <text x="80" y="92" font-family="Segoe UI, Arial" font-size="26" fill="#fff" font-weight="900">
+        Conclusión: cada arquitectura se elige según el contexto
+      </text>
+
+      <!-- Traditional column -->
+      <rect x="120" y="150" width="430" height="310" rx="18" fill="#f8fafc" stroke="#e2e8f0"/>
+      <text x="150" y="195" font-family="Segoe UI, Arial" font-size="20" fill="#0f172a" font-weight="900">
+        Tradicional
+      </text>
+      <text x="150" y="235" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• Monolito / capas</text>
+      <text x="150" y="265" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• DB compartida</text>
+      <text x="150" y="295" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• Despliegue conjunto</text>
+      <text x="150" y="325" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• Escalado vertical</text>
+      <text x="150" y="355" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• Simplicidad inicial</text>
+      <text x="150" y="385" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• Cambios impactan más</text>
+
+      <!-- Modern column -->
+      <rect x="650" y="150" width="430" height="310" rx="18" fill="#e0f2fe" stroke="#38bdf8"/>
+      <text x="680" y="195" font-family="Segoe UI, Arial" font-size="20" fill="#0f172a" font-weight="900">
+        Moderna
+      </text>
+      <text x="680" y="235" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a">• Microservicios / dominios</text>
+      <text x="680" y="265" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a">• APIs / eventos</text>
+      <text x="680" y="295" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a">• Despliegue independiente</text>
+      <text x="680" y="325" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a">• Escalado horizontal</text>
+      <text x="680" y="355" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a">• Observabilidad / CI-CD</text>
+      <text x="680" y="385" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a">• Complejidad operativa mayor</text>
+
+      <!-- Arrow -->
+      <line x1="550" y1="305" x2="650" y2="305" stroke="#1e3c72" stroke-width="10" stroke-linecap="round"/>
+      <polygon points="650,305 636,296 636,314" fill="#1e3c72"/>
+      <text x="560" y="285" font-family="Segoe UI, Arial" font-size="14" fill="#475569">Evolución</text>
+    </svg>
+  </div>
+
+  <div class="card">
+    <h2>Cierre</h2>
+    <p>
+      En conclusión, la arquitectura tradicional es adecuada cuando se prioriza simplicidad y control centralizado,
+      mientras que la arquitectura moderna se vuelve clave cuando el sistema necesita escalar, integrarse con
+      múltiples servicios y evolucionar rápidamente. En ambos casos, documentar, modelar con UML y definir
+      interfaces (APIs) con claridad es lo que permite construir sistemas sostenibles y profesionales.
+    </p>
+  </div>
+
+</div>
+
+<footer>© 2026 - Arquitectura de Software</footer>
+<script src="app.js"></script>
+</body>
+</html>

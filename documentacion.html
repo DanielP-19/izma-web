@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Documentación | Arquitectura de Software</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Documentación Arquitectónica</h1>
+  <p>Importancia de documentar la arquitectura (claridad, calidad y evolución del sistema)</p>
+</header>
+
+<div class="navbar" data-active="documentacion">
+  <div class="navbar-inner">
+    <div class="nav-title">Menú del Proyecto</div>
+    <button class="menu-btn" type="button" id="menuToggle" aria-expanded="false">
+      <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      Secciones
+    </button>
+  </div>
+
+  <div class="dropdown" id="menuDropdown">
+    <div class="menu" id="menuLinks">
+      <a href="index.html" data-key="inicio">Inicio <span class="badge">🏠</span></a>
+      <a href="presentacion.html" data-key="presentacion">Presentación <span class="badge">👤</span></a>
+      <a href="documentacion.html" data-key="documentacion">Documentación <span class="badge">📄</span></a>
+      <a href="uml.html" data-key="uml">UML <span class="badge">🧩</span></a>
+      <a href="clases.html" data-key="clases">Clases <span class="badge">📦</span></a>
+      <a href="componentes.html" data-key="componentes">Componentes <span class="badge">🧱</span></a>
+      <a href="despliegue.html" data-key="despliegue">Despliegue <span class="badge">☁️</span></a>
+      <a href="apis.html" data-key="apis">APIs <span class="badge">🔌</span></a>
+      <a href="conclusion.html" data-key="conclusion">Conclusión <span class="badge">✅</span></a>
+      <a href="referencias.html" data-key="referencias">Referencias <span class="badge">📚</span></a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h2>¿Qué es la documentación de arquitectura?</h2>
+    <p>
+      La documentación de arquitectura describe las decisiones estructurales esenciales de un sistema:
+      cómo se organiza, qué componentes existen, cómo se comunican, cómo se despliega y qué decisiones
+      garantizan atributos de calidad como seguridad, rendimiento, disponibilidad y mantenibilidad.
+    </p>
+    <p class="muted">
+      Su valor principal es que convierte el conocimiento arquitectónico en información clara, verificable y reusable.
+    </p>
+
+    <!-- ✅ IMAGEN SIMULADA 1 (SVG): documentación como "mapa" del sistema -->
+    <svg class="img" viewBox="0 0 1200 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama simulado: documentación como mapa de arquitectura">
+      <defs>
+        <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#1e3c72"/>
+          <stop offset="1" stop-color="#2a5298"/>
+        </linearGradient>
+        <filter id="sh1" x="-20%" y="-20%" width="140%" height="140%">
+          <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity="0.16"/>
+        </filter>
+      </defs>
+
+      <rect x="40" y="40" width="1120" height="440" rx="22" fill="#fff" filter="url(#sh1)"/>
+      <rect x="40" y="40" width="1120" height="80" rx="22" fill="url(#bg1)"/>
+      <text x="80" y="92" font-family="Segoe UI, Arial" font-size="28" fill="#fff" font-weight="900">
+        Documentación = mapa de la arquitectura
+      </text>
+
+      <rect x="110" y="160" width="360" height="290" rx="18" fill="#f8fafc" stroke="#e2e8f0"/>
+      <text x="145" y="205" font-family="Segoe UI, Arial" font-size="22" fill="#0f172a" font-weight="900">Sistema</text>
+      <text x="145" y="240" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• Componentes principales</text>
+      <text x="145" y="270" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• Responsabilidades</text>
+      <text x="145" y="300" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• Integraciones</text>
+      <text x="145" y="330" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• Restricciones</text>
+      <text x="145" y="360" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• Atributos de calidad</text>
+
+      <rect x="520" y="160" width="560" height="290" rx="18" fill="#e0f2fe" stroke="#38bdf8"/>
+      <text x="555" y="205" font-family="Segoe UI, Arial" font-size="22" fill="#0f172a" font-weight="900">Documentación arquitectónica</text>
+
+      <rect x="555" y="235" width="240" height="70" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="575" y="275" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a" font-weight="800">Vistas</text>
+      <text x="645" y="275" font-family="Segoe UI, Arial" font-size="14" fill="#475569">(contexto, lógica, despliegue)</text>
+
+      <rect x="820" y="235" width="240" height="70" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="840" y="275" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a" font-weight="800">Diagramas</text>
+      <text x="930" y="275" font-family="Segoe UI, Arial" font-size="14" fill="#475569">(UML, componentes)</text>
+
+      <rect x="555" y="325" width="240" height="70" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="575" y="365" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a" font-weight="800">Decisiones</text>
+      <text x="675" y="365" font-family="Segoe UI, Arial" font-size="14" fill="#475569">(trade-offs)</text>
+
+      <rect x="820" y="325" width="240" height="70" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="840" y="365" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a" font-weight="800">Contratos</text>
+      <text x="930" y="365" font-family="Segoe UI, Arial" font-size="14" fill="#475569">(APIs / eventos)</text>
+
+      <path d="M470 305 C500 305, 500 305, 520 305" stroke="#1e3c72" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <polygon points="520,305 508,298 508,312" fill="#1e3c72"/>
+    </svg>
+  </div>
+
+  <div class="card">
+    <h2>Importancia estratégica</h2>
+    <p>
+      Documentar la arquitectura es esencial porque mantiene el control del diseño a lo largo del tiempo.
+      En proyectos reales, el sistema evoluciona, cambian requisitos y se integran nuevas personas o tecnologías.
+      Sin documentación, el conocimiento se vuelve informal y se pierde.
+    </p>
+
+    <ul>
+      <li><b>Comunicación:</b> alinea al equipo sobre la estructura del sistema y su comportamiento esperado.</li>
+      <li><b>Mantenibilidad:</b> reduce el tiempo para entender el sistema y localizar impactos de cambios.</li>
+      <li><b>Calidad:</b> permite verificar decisiones frente a requisitos de seguridad, rendimiento y disponibilidad.</li>
+      <li><b>Gestión de riesgos:</b> hace visibles dependencias, restricciones y puntos críticos antes de fallar.</li>
+      <li><b>Continuidad:</b> facilita el reemplazo/rotación del equipo sin pérdida de conocimiento.</li>
+    </ul>
+
+    <!-- ✅ IMAGEN SIMULADA 2 (SVG): impacto directo en calidad -->
+    <svg class="img" viewBox="0 0 1200 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama simulado: documentación impacta atributos de calidad">
+      <defs>
+        <filter id="sh2" x="-20%" y="-20%" width="140%" height="140%">
+          <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity="0.16"/>
+        </filter>
+      </defs>
+
+      <rect x="40" y="40" width="1120" height="440" rx="22" fill="#fff" filter="url(#sh2)"/>
+      <text x="80" y="105" font-family="Segoe UI, Arial" font-size="26" fill="#1e3c72" font-weight="900">
+        Documentación → mejor control de calidad arquitectónica
+      </text>
+
+      <rect x="110" y="160" width="360" height="270" rx="18" fill="#e0f2fe" stroke="#38bdf8"/>
+      <text x="145" y="205" font-family="Segoe UI, Arial" font-size="22" fill="#0f172a" font-weight="900">Documentación</text>
+      <text x="145" y="245" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a">• Componentes y responsabilidades</text>
+      <text x="145" y="275" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a">• Flujos e integraciones</text>
+      <text x="145" y="305" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a">• Restricciones y decisiones</text>
+      <text x="145" y="335" font-family="Segoe UI, Arial" font-size="16" fill="#0f172a">• Despliegue y operación</text>
+
+      <path d="M470 295 C520 295, 520 295, 560 295" stroke="#1e3c72" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <polygon points="560,295 548,288 548,302" fill="#1e3c72"/>
+
+      <rect x="590" y="160" width="520" height="270" rx="18" fill="#f8fafc" stroke="#e2e8f0"/>
+      <text x="625" y="205" font-family="Segoe UI, Arial" font-size="22" fill="#0f172a" font-weight="900">Atributos de calidad</text>
+
+      <rect x="625" y="235" width="220" height="70" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="645" y="275" font-family="Segoe UI, Arial" font-size="16" fill="#475569">Seguridad</text>
+
+      <rect x="865" y="235" width="220" height="70" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="885" y="275" font-family="Segoe UI, Arial" font-size="16" fill="#475569">Rendimiento</text>
+
+      <rect x="625" y="325" width="220" height="70" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="645" y="365" font-family="Segoe UI, Arial" font-size="16" fill="#475569">Disponibilidad</text>
+
+      <rect x="865" y="325" width="220" height="70" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="885" y="365" font-family="Segoe UI, Arial" font-size="16" fill="#475569">Mantenibilidad</text>
+    </svg>
+  </div>
+
+  <div class="card">
+    <h2>¿Qué debe incluir una documentación de arquitectura profesional?</h2>
+    <p>
+      Para que la documentación sea útil, debe enfocarse en lo esencial del diseño: estructura, comunicación,
+      despliegue y criterios de calidad. Debe ser clara, coherente y fácil de actualizar.
+    </p>
+
+    <table>
+      <tr>
+        <th>Elemento</th>
+        <th>Qué describe</th>
+        <th>Por qué es importante</th>
+      </tr>
+      <tr>
+        <td>Contexto</td>
+        <td>Propósito, usuarios, límites, dependencias externas</td>
+        <td>Evita malentendidos del alcance y responsabilidades</td>
+      </tr>
+      <tr>
+        <td>Componentes</td>
+        <td>Módulos/servicios y sus responsabilidades</td>
+        <td>Mejora mantenibilidad y control de cambios</td>
+      </tr>
+      <tr>
+        <td>Interfaces</td>
+        <td>Contratos de comunicación (APIs / integraciones)</td>
+        <td>Reduce acoplamiento y mejora interoperabilidad</td>
+      </tr>
+      <tr>
+        <td>Despliegue</td>
+        <td>Dónde corre el sistema y cómo se publica</td>
+        <td>Impacta rendimiento, disponibilidad y operación</td>
+      </tr>
+      <tr>
+        <td>Decisiones</td>
+        <td>Justificación de patrones/tecnologías y trade-offs</td>
+        <td>Da trazabilidad y evita repetir errores</td>
+      </tr>
+    </table>
+
+    <!-- ✅ IMAGEN SIMULADA 3 (SVG): “checklist” de documentación -->
+    <svg class="img" viewBox="0 0 1200 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama simulado: checklist de documentación arquitectónica">
+      <defs>
+        <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#38bdf8"/>
+          <stop offset="1" stop-color="#1e3c72"/>
+        </linearGradient>
+        <filter id="sh3" x="-20%" y="-20%" width="140%" height="140%">
+          <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity="0.16"/>
+        </filter>
+      </defs>
+
+      <rect x="40" y="40" width="1120" height="440" rx="22" fill="#fff" filter="url(#sh3)"/>
+      <rect x="40" y="40" width="1120" height="78" rx="22" fill="url(#bg3)"/>
+      <text x="80" y="92" font-family="Segoe UI, Arial" font-size="26" fill="#fff" font-weight="900">
+        Checklist — Documentación de Arquitectura
+      </text>
+
+      <!-- left column -->
+      <g font-family="Segoe UI, Arial" font-size="18" fill="#0f172a">
+        <text x="110" y="160" font-weight="900">Debe responder:</text>
+
+        <circle cx="120" cy="205" r="10" fill="#38bdf8"/><text x="145" y="212">¿Qué componentes existen?</text>
+        <circle cx="120" cy="250" r="10" fill="#38bdf8"/><text x="145" y="257">¿Cómo se comunican?</text>
+        <circle cx="120" cy="295" r="10" fill="#38bdf8"/><text x="145" y="302">¿Dónde se despliega?</text>
+        <circle cx="120" cy="340" r="10" fill="#38bdf8"/><text x="145" y="347">¿Qué decisiones se tomaron?</text>
+        <circle cx="120" cy="385" r="10" fill="#38bdf8"/><text x="145" y="392">¿Qué calidad se garantiza?</text>
+      </g>
+
+      <!-- right column -->
+      <rect x="720" y="150" width="410" height="285" rx="18" fill="#f8fafc" stroke="#e2e8f0"/>
+      <text x="760" y="195" font-family="Segoe UI, Arial" font-size="18" fill="#0f172a" font-weight="900">Buenas prácticas</text>
+      <text x="760" y="235" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• Mantenerla actualizada</text>
+      <text x="760" y="265" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• Enfocarse en lo esencial</text>
+      <text x="760" y="295" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• Claridad y consistencia</text>
+      <text x="760" y="325" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• Versionar cambios</text>
+      <text x="760" y="355" font-family="Segoe UI, Arial" font-size="16" fill="#475569">• Facilitar consulta rápida</text>
+    </svg>
+  </div>
+
+  <div class="card">
+    <h2>Referencia</h2>
+    <!-- ✅ SOLO EL ENLACE (clicable y directo) -->
+    <a href="https://www.iso.org/standard/50508.html" target="_blank" rel="noopener noreferrer">
+      https://www.iso.org/standard/50508.html
+    </a>
+  </div>
+
+</div>
+
+<footer>© 2026 - Arquitectura de Software</footer>
+<script src="app.js"></script>
+</body>
+</html>
